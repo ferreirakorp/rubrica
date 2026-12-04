@@ -1,0 +1,22 @@
+{
+  "id": "./",
+  "name": "Rubrica — Editor de PDF",
+  "short_name": "Rubrica",
+  "description": "Edite, assine e partilhe PDFs no telemóvel ou no computador. Tudo fica no seu aparelho.",
+  "lang": "pt",
+  "start_url": "./inicio/",
+  "scope": "./",
+  "display": "standalone",
+  "display_override": ["window-controls-overlay", "standalone"],
+  "orientation": "any",
+  "background_color": "#FFFFFF",
+  "theme_color": "#FFFFFF",
+  "categories": ["productivity", "business", "utilities"],
+  "icons": [
+    { "src": "icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png" },
+    { "src": "icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ],
+  "file_handlers": [{ "action": "./inicio/", "accept": { "application/pdf": [".pdf"] } }],
+  "launch_handler": { "client_mode": "focus-existing" }
+}
